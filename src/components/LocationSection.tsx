@@ -1,13 +1,20 @@
-// src/components/LocationSection.tsx
 import { ExternalLink, MapPin, MessageCircle } from "lucide-react";
+import ScrollReveal from "@/components/ScrollReveal";
 import { SITE_CONFIG } from "@/data/site";
 
 export default function LocationSection() {
   return (
-    <section id="lokasi" className="bg-white pt-[20px] pb-[14px] md:pt-[28px] md:pb-[20px]">
+    <section
+      id="lokasi"
+      className="overflow-x-clip bg-white pt-[20px] pb-[14px] md:pt-[28px] md:pb-[20px]"
+    >
       <div className="mx-auto max-w-[1080px] px-4 sm:px-6">
         <div className="grid grid-cols-1 overflow-hidden rounded-[16px] border border-[#e2e8f0] bg-white shadow-[0_1px_2px_rgba(15,23,42,0.05)] lg:grid-cols-[5fr_7fr]">
-          <div className="flex min-w-0 flex-col justify-between gap-[18px] p-4 sm:px-[28px] sm:py-[24px]">
+          <ScrollReveal
+            direction="left"
+            distance={32}
+            className="flex min-w-0 flex-col justify-between gap-[18px] p-4 sm:px-[28px] sm:py-[24px]"
+          >
             <div>
               <span className="mb-2.5 inline-block rounded-full bg-[#fff7ed] px-2.5 py-1 text-[0.7rem] font-bold uppercase tracking-[0.06em] text-[#ea580c]">
                 KUNJUNGI BENGKEL KAMI
@@ -49,7 +56,7 @@ export default function LocationSection() {
                 Buka di Google Maps
               </a>
             </div>
-          </div>
+          </ScrollReveal>
 
           <div className="relative h-[300px] w-full border-t border-[#e2e8f0] bg-[#f1f5f9] lg:h-full lg:min-h-[320px] lg:border-l lg:border-t-0">
             <iframe

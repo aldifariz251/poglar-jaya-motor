@@ -158,7 +158,7 @@ export default function ReviewSlider({ data }: ReviewSliderProps) {
             type="button"
             onClick={() => goToSlide(activeIndex - 1)}
             aria-label="Ulasan sebelumnya"
-            className="inline-flex h-7 w-7 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-slate-900 transition-colors hover:border-orange-600/40 hover:bg-orange-50 hover:text-orange-600"
+            className="inline-flex h-7 w-7 cursor-pointer items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-slate-900 transition-colors hover:border-orange-600/40 hover:bg-orange-50 hover:text-orange-600"
           >
             <ChevronLeft className="h-3.5 w-3.5" />
           </button>
@@ -166,7 +166,7 @@ export default function ReviewSlider({ data }: ReviewSliderProps) {
             type="button"
             onClick={() => goToSlide(activeIndex + 1)}
             aria-label="Ulasan berikutnya"
-            className="inline-flex h-7 w-7 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-slate-900 transition-colors hover:border-orange-600/40 hover:bg-orange-50 hover:text-orange-600"
+            className="inline-flex h-7 w-7 cursor-pointer items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-slate-900 transition-colors hover:border-orange-600/40 hover:bg-orange-50 hover:text-orange-600"
           >
             <ChevronRight className="h-3.5 w-3.5" />
           </button>
